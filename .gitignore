@@ -7,3 +7,4 @@ backend/uploads/
 frontend/dist/
 .DS_Store
 Thumbs.db
+ai-model/data/
