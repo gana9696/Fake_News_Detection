@@ -8,3 +8,6 @@ frontend/dist/
 .DS_Store
 Thumbs.db
 ai-model/data/
+ai-model/data/Fake.csv
+ai-model/data/True.csv
+ai-model/data/final_data.csv
